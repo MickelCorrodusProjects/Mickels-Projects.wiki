@@ -16,9 +16,7 @@ I developed a real-time environment that links active directory users to Okta Po
 ✅ Logon as a User from Azure and Access relevant apps in Okta Portal
 
 🔧 Technical Architecture:
-Programming Language: Python 3.x
-Cloud Provider: AWS (Lambda, S3, EventBridge, SNS)
-External API: SportsData.io API (for live NBA game scores)
+
 
 📂 Check out my project on GitHub:
 https://lnkd.in/e5GfSC7c 
